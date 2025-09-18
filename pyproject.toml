@@ -1,0 +1,19 @@
+[project]
+name = "2025-patchclamp-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "altair>=5.5.0",
+    "beautifulsoup4>=4.13.4",
+    "black>=25.1.0",
+    "fastparquet>=2024.11.0",
+    "pandas>=2.2.3",
+    "pingouin>=0.5.5",
+    "pyabf>=2.3.8",
+    "pyarrow>=19.0.1",
+    "scipy>=1.15.2",
+    "seaborn>=0.13.2",
+    "vl-convert-python>=1.7.0",
+]
